@@ -2,11 +2,15 @@
 
 > Music visualizer with real-time mood detection and physics-based fluid visuals. Inspired by the Apple Music/iTunes visualizer — but smarter and more customizable.
 
+**[Try it in your browser](https://djleamen.github.io/better-visualizer/)**
+
+![Particles, waveform ribbon and center orb reacting to an audio file, with the Stats panel showing the detected mood](docs/screenshot.jpg)
+
 ## Features
 
 - **Real-time audio** – microphone input or drop any audio file
 - **Mood detection** – Meyda extracts perceptual audio features (energy, spectral centroid, MFCCs, chroma, ZCR, flux) every ~512 samples; a weighted classifier maps them onto 6 mood archetypes in real time
-- **Adaptive theming** – colour palette, bloom intensity, particle speed, and trail decay all smoothly transition based on detected mood
+- **Adaptive theming** – colour palette, bloom intensity, particle brightness, and particle speed all smoothly transition based on detected mood
 - **Physics particle system** – 2 200 particles with spring-orbit forces, frequency-band attractors, vortex, turbulence, and beat-triggered shockwaves
 - **Three.js renderer + post-processing** – UnrealBloomPass gives the iconic iTunes glow; frequency ring, waveform ribbon, and pulsing center orb complete the scene
 
@@ -38,4 +42,9 @@ To capture system audio on macOS install a virtual audio device (e.g. BlackHole 
 - [Three.js](https://threejs.org/) — 3D rendering + UnrealBloom post-processing
 - [Meyda](https://meyda.js.org/) — real-time audio feature extraction
 - [Vite](https://vitejs.dev/) — build & dev server
-Music / audio visualizer app
+
+Pushes to `main` deploy to GitHub Pages through `.github/workflows/deploy.yml`.
+
+## License
+
+[MIT](LICENSE)
