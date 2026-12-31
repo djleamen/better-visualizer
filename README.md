@@ -4,7 +4,13 @@
 
 **[Try it in your browser](https://djleamen.github.io/better-visualizer/)**
 
-![Particles, waveform ribbon and center orb reacting to an audio file, with the Stats panel showing the detected mood](docs/screenshot.jpg)
+![Better Visualizer playing Kickstart My Heart by Mötley Crüe, detected as Energetic](docs/kickstart-my-heart.png)
+
+*Kickstart My Heart - Mötley Crüe*
+
+![Better Visualizer playing Escapism by Raye, detected as Melancholic](docs/escapism.png)
+
+*Escapism - Raye*
 
 ## Features
 
